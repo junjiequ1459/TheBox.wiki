@@ -9,7 +9,7 @@
 ## Monday
 - Build React app - Kevin, Rex
 - Build express backend app - Joey, Zahi
-- Finish User Auth and style - ALL
+- Finish User Auth and style including Profiles - ALL
 - Investigate Websockets - ALL
 
 ## Tuesday
