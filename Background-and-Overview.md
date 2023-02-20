@@ -1,1 +1,1 @@
-test
+The Box is an exciting new app that brings the thrill of party games to your digital devices. Designed for friends and family to enjoy together, The Box offers a range of fun and engaging games that are perfect for any social occasion. Whether you're looking to liven up a family get-together, celebrate a special occasion, or just hang out with friends, The Box is the app for you.
